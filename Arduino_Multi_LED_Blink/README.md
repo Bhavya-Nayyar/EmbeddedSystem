@@ -1,3 +1,8 @@
+# Project Structure
+
+<img width="162" height="162" alt="LED Blinking File Structure" src="https://github.com/user-attachments/assets/74c9b5f0-7748-4487-8239-7f4a5e1f54b3" />
+
+
 # A.	 Project Overview – 
 
 ## 1.	Project Title – Multi-LED Blinking
