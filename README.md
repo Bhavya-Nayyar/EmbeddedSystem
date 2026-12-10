@@ -83,6 +83,14 @@ The project demonstrates CAN peripheral configuration, bit-timing calculation, s
 
 **Technologies:** STM32F446RE · ESP32 · Embedded C · HAL · ESP-IDF · CAN/TWAI · CMake
 
+---
+
+### 8. Arduino Multi LED Blinking
+
+An Arduino Uno R3 project done using bare metal code to blink 3 different coloured LEDs.
+
+**Technologies:** Arduino Uno R3 · ATmega328P · AVR-GCC · Embedded C · GPIO 
+
 ## Repository Structure
 
 ```text
@@ -101,3 +109,5 @@ EmbeddedSystem/
 ├── I2C_Driver/
 │
 └── CAN_Bus_/
+│
+└── Arduino_Multi_LED_Blink_/
