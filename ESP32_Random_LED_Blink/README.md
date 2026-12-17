@@ -48,11 +48,11 @@
 
 ## 1.	Wiring and Pin Mapping –: 
 
-    | Component	 |    Interface	 |   Pin Number  |
-    |------------|---------------|--------------| 
-    | Red LED	   |   GPIO	       |   4          |
-    | Blue LED	 |     GPIO	     |     5        |
-    | Green LED  |     GPIO	     |     18        |
+| Component	 |    Interface	 |   Pin Number  |
+|------------|---------------|--------------| 
+| Red LED	   |   GPIO	       |   4          |
+| Blue LED	 |     GPIO	     |     5        |
+| Green LED  |     GPIO	     |     18        |
 
 
 <img width="1200" height="1600" alt="WhatsApp Image 2026-12-10 at 11 02 22" src="https://github.com/user-attachments/assets/90436ed6-951d-42ab-b96f-5bb7cee96302" />
