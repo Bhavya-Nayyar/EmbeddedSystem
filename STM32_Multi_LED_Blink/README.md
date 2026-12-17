@@ -9,6 +9,9 @@
   │       ├── main.c
   ├── Drivers/
   |── cmake/
+  |── docs/
+  |──     |── photos
+  |──     |── video
   ├── CMakeLists.txt
   ├── CMakePresets.json
   ├── STM32F446xx_FLASH.ld
