@@ -59,7 +59,9 @@
 | Yellow button (ADC view) |	GPIO	| 23 |
 | Potentiometer	ADC1 channel 4	| GPIO | 32 |
 | LCD 16x2 (HD44780, I2C address 0x27) |	I2C (SDA / SCL) |	25 / 26 |
- 
+
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-16 at 09 54 22" src="https://github.com/user-attachments/assets/3adeb274-ffa1-4974-9537-e31840c43dcd" />
+
 
 The input voltage of the ESP32 is 5V via the USB, which is stepped down to 3.3V by the board. The ADC is set to 12-bit width and 12 dB attenuation, so raw readings range from 0 to 4095.
 
