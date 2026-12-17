@@ -1,4 +1,4 @@
-<img width="853" height="460" alt="ESP32_LED_Blinking_Terminal" src="https://github.com/user-attachments/assets/3e9c1d98-26e2-4e91-a928-fd1818702a9a" /># Project Structure -
+# Project Structure -
 
 ```
   ESP32_Random_LED_Blink
