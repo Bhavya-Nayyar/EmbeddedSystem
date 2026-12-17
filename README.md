@@ -4,6 +4,29 @@ A collection of embedded systems projects developed using
 microcontrollers, sensors, communication interfaces, RTOS concepts,
 and firmware development tools.
 
+## Repository Structure
+
+```text
+EmbeddedSystem/
+│
+├── Smart Sensor Hub/
+│
+├── Firmware_Over_The_Air/
+│
+├── Fight_The_Timer_Game/
+│
+├── UART_Driver/
+│
+├── SPI_Driver/
+│
+├── I2C_Driver/
+│
+└── CAN_Bus_/
+│
+└── Arduino_Multi_LED_Blink_/
+|
+|── ESP32_Multi_LED_Blink
+
 ## Projects
 
 ### 1. Smart Sensor Hub
@@ -80,27 +103,3 @@ An Arduino Uno R3 project done using bare metal code to blink 3 different colour
 ### 9. ESP32 Multi LED Blink
 
 ESP32 project made using ESP-IDF to blink 3 different coloured LEDs.
-
-
-## Repository Structure
-
-```text
-EmbeddedSystem/
-│
-├── Smart Sensor Hub/
-│
-├── Firmware_Over_The_Air/
-│
-├── Fight_The_Timer_Game/
-│
-├── UART_Driver/
-│
-├── SPI_Driver/
-│
-├── I2C_Driver/
-│
-└── CAN_Bus_/
-│
-└── Arduino_Multi_LED_Blink_/
-|
-|── ESP32_Multi_LED_Blink
