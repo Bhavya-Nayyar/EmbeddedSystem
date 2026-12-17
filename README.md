@@ -23,6 +23,8 @@ EmbeddedSystem/
 │
 └── CAN_Bus_/
 │
+|── Walkie_Talkie/
+|
 └── Arduino_Multi_LED_Blink_/
 |
 |── ESP32_Multi_LED_Blink/
@@ -90,55 +92,61 @@ EmbeddedSystem/
 
 ---
 
-### 8. Arduino Multi LED Blinking
+### 8. Walkie-Talkie
+
+      A walkie-talkie made to communicate between an STM32 and an ESP32.
+
+---
+
+### 9. Arduino Multi LED Blinking
 
       An Arduino Uno R3 project done using bare metal code to blink 3 different coloured LEDs.
 
 ---
 
-### 9. ESP32 Multi LED Blink
+### 10. ESP32 Multi LED Blink
 
       ESP32 project made using ESP-IDF to blink 3 different coloured LEDs.
 
 ---
 
-### 10. STM32 Multi LED Blink
+### 11. STM32 Multi LED Blink
 
       STM32 project made using STM-HAL API to blink 3 different coloured LEDS.
 
 ---
 
-### 11. Arduino Random LED Blink
+### 12. Arduino Random LED Blink
 
       Arduino Uno R3 project made using bare metal C to blink 3 different coloured LEDs in a random sequence.
 
 ---
 
-### 12. ESP32 Random LED Blink
+### 13. ESP32 Random LED Blink
 
       ESP32 project made using ESP-IDF to blink 3 different coloured LEDs in a random sequence.
 
 ---
 
-### 13. STM32 Random LED Blink
+### 14. STM32 Random LED Blink
 
       STM32 project made using STM-HAL API to blink 3 different coloured LEDs in a random sequence.
 
 ---
 
-### 14. Arduino Potentiometer LCD
+### 15. Arduino Potentiometer LCD
 
       Arduino Uno R3 project made using bare metal C to display potentiometer's ADC values on the I2C LCD module. There are 3 different coloured LEDs turning on or off as the value progresses. And a buzzer beeps once,           twice and thrice as the sequence progresses.
 
 ---
 
-### 15. ESP32 Potentiometer LCD
+### 16. ESP32 Potentiometer LCD
 
       ESP32 project made using ESP-IDF to display potentiometer's ADC values on the I2C LCD module. There are 3 different coloured LEDs turning on or off as the value progresses. And a buzzer beeps once,           twice         and thrice as the sequence progresses.
 
 ---
 
-### 16. STM32 Potentiometer LCD
+### 17. STM32 Potentiometer LCD
 
       STM32 project made using STM-HAL API to display potentiometer's ADC values on the I2C LCD module. There are 3 different coloured LEDs turning on or off as the value progresses. And a buzzer beeps once,                     twice and thrice as the sequence progresses.
 
