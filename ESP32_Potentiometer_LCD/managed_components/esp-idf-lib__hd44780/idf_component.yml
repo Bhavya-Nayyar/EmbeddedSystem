@@ -1,0 +1,19 @@
+dependencies: {}
+description: Driver for HD44780 compatible LCD text displays
+discussion: https://github.com/esp-idf-lib/core/discussions
+documentation: https://esp-idf-lib.github.io/hd44780/
+files:
+  exclude:
+  - docs/**/*
+  include:
+  - idf_component.yml
+issues: https://github.com/esp-idf-lib/hd44780/issues
+license: BSD-3-Clause
+maintainers:
+- Ruslan V. Uss (@UncleRus) <unclerus@gmail.com>
+repository: git://github.com/esp-idf-lib/hd44780.git
+repository_info:
+  commit_sha: 8b0833f266d0c6beaeffdf1ffa3317a50537e38c
+  path: .
+url: https://github.com/esp-idf-lib/core
+version: 1.3.4
