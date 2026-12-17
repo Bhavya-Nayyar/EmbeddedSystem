@@ -1,8 +1,11 @@
 # Project Structure -
 ```
   Arduino_Random_LED_Blink
-  |---Makefile
-  |---arduino_random_led_blink_09_12_26.c
+  |--docs/
+  |--    |-- photos/
+  |--    |-- video/
+  |--Makefile
+  |--arduino_random_led_blink_09_12_26.c
 ```
 
 ---
