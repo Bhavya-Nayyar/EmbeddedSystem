@@ -1,4 +1,4 @@
-<img width="1200" height="1600" alt="WhatsApp Image 2026-12-08 at 18 42 56" src="https://github.com/user-attachments/assets/30c9e034-2b3b-49b4-8815-d716c8899d72" /># Project Structure -:
+# Project Structure -:
   ```
   STM32_Multi_LED_Blink/
   |──.settings/
