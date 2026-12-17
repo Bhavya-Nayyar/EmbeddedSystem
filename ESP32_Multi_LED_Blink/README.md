@@ -1,3 +1,18 @@
+# Project Structure -:
+  ```
+  ESP32_Multi_LED_Blink
+  |
+  |--docs/
+  |      |--photos
+  |      |--video
+  |--main/
+  |      |--CMakeLists.txt
+  |      |--esp32_led_blink_08_12_26.c
+  |--CMakeLists.txt
+  |--README.md
+  ```
+  
+
 # A.	 Project Overview – 
 
 ## 1.	Project Title –:
