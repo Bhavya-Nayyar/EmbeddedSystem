@@ -42,6 +42,8 @@ EmbeddedSystem/
 |──ESP32_Potentiometer_LCD
 |
 |──STM32_Potentiometer_LCD
+|
+|──Arduino_Stopwatch_Timer
 ```
 
 ## Projects
@@ -151,3 +153,7 @@ EmbeddedSystem/
       STM32 project made using STM-HAL API to display potentiometer's ADC values on the I2C LCD module. There are 3 different coloured LEDs turning on or off as the value progresses. And a buzzer beeps once,                     twice and thrice as the sequence progresses.
 
 ---
+
+### 18. Arduino Stopwatch Timer
+
+      Arduino Uno R3 project made using push buttons, active buzzer, 16x2 LCD and LEDs to display and run stopwatch and timer on the LCD screen with start, stop, reset and default screen button features.
