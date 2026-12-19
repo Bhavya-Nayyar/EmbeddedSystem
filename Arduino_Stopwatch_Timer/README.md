@@ -3,6 +3,12 @@
 ```
 Arduino_Stopwatch_Timer
 |
+|__docs/
+|      |
+|      |__photos/
+|      |
+|      |__video/
+|       
 |__lib/
 |
 |__Makefile
