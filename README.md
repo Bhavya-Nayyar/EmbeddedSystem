@@ -44,6 +44,10 @@ EmbeddedSystem/
 |──STM32_Potentiometer_LCD
 |
 |──Arduino_Stopwatch_Timer
+|
+|__ESP32_Stopwatch_Timer
+|
+|__STM32_Stopwatch_Timer
 ```
 
 ## Projects
@@ -157,3 +161,19 @@ EmbeddedSystem/
 ### 18. Arduino Stopwatch Timer
 
       Arduino Uno R3 project made using push buttons, active buzzer, 16x2 LCD and LEDs to display and run stopwatch and timer on the LCD screen with start, stop, reset and default screen button features.
+
+---
+
+### 19. ESP32 Stopwatch Timer
+
+      ESP32 project made using ESP-IDF to display stopwatch and timer on 16x2 LCD screen.
+
+
+---
+
+### 20. STM32 Stopwatch Timer
+
+      STM32 project made using STM-HAL API to display stopwatch and timer on 16x2 LCD screen.
+
+---
+
